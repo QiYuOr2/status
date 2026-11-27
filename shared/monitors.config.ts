@@ -36,7 +36,8 @@ export const MONITORS: MonitorConfig[] = [
         urlEnv: "BOKU_SYNC_URL",
         path: "/status",
         checkType: "boku-sync-status",
-        degradedMs: 2500,
+        timeoutMs: 15_000,
+        degradedMs: 8000,
         primary: true,
       },
       {
