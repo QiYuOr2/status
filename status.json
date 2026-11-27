@@ -1,0 +1,1959 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-27T12:07:19.631Z",
+  "intervalMinutes": 5,
+  "overallStatus": "operational",
+  "services": [
+    {
+      "id": "nanabot-site",
+      "name": "NanaBot 控制台",
+      "group": "NanaBot",
+      "status": "nodata",
+      "uptime30d": null,
+      "latencyMs": null,
+      "checkedAt": null,
+      "endpoints": [
+        {
+          "id": "health",
+          "label": "/api/health",
+          "status": "nodata",
+          "httpStatus": null,
+          "latencyMs": null,
+          "checkedAt": null,
+          "error": "未配置 NANABOT_SITE_URL"
+        }
+      ],
+      "days": [
+        {
+          "date": "2026-10-29",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-10-30",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-10-31",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-01",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-02",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-03",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-04",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-05",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-06",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-07",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-08",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-09",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-10",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-11",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-12",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-13",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-14",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-15",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-16",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-17",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-18",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-19",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-20",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-21",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-22",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-23",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-24",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-25",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-26",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-27",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        }
+      ]
+    },
+    {
+      "id": "boku-sync",
+      "name": "Boku Sync Server",
+      "group": "Boku",
+      "status": "nodata",
+      "uptime30d": null,
+      "latencyMs": null,
+      "checkedAt": null,
+      "endpoints": [
+        {
+          "id": "status",
+          "label": "/status",
+          "status": "nodata",
+          "httpStatus": null,
+          "latencyMs": null,
+          "checkedAt": null,
+          "error": "未配置 BOKU_SYNC_URL"
+        },
+        {
+          "id": "healthz",
+          "label": "/healthz",
+          "status": "nodata",
+          "httpStatus": null,
+          "latencyMs": null,
+          "checkedAt": null,
+          "error": "未配置 BOKU_SYNC_URL"
+        }
+      ],
+      "days": [
+        {
+          "date": "2026-10-29",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-10-30",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-10-31",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-01",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-02",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-03",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-04",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-05",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-06",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-07",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-08",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-09",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-10",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-11",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-12",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-13",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-14",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-15",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-16",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-17",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-18",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-19",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-20",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-21",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-22",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-23",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-24",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-25",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-26",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-27",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        }
+      ]
+    },
+    {
+      "id": "boku-rei-bridge",
+      "name": "Boku Rei Bridge",
+      "group": "Boku",
+      "status": "nodata",
+      "uptime30d": null,
+      "latencyMs": null,
+      "checkedAt": null,
+      "endpoints": [
+        {
+          "id": "health",
+          "label": "/health",
+          "status": "nodata",
+          "httpStatus": null,
+          "latencyMs": null,
+          "checkedAt": null,
+          "error": "未配置 BOKU_REI_BRIDGE_URL"
+        },
+        {
+          "id": "diary-status",
+          "label": "/diary/status",
+          "status": "nodata",
+          "httpStatus": null,
+          "latencyMs": null,
+          "checkedAt": null,
+          "error": "未配置 BOKU_REI_BRIDGE_URL"
+        }
+      ],
+      "days": [
+        {
+          "date": "2026-10-29",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-10-30",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-10-31",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-01",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-02",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-03",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-04",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-05",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-06",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-07",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-08",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-09",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-10",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-11",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-12",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-13",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-14",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-15",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-16",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-17",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-18",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-19",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-20",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-21",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-22",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-23",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-24",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-25",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-26",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-27",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        }
+      ]
+    },
+    {
+      "id": "qiyuor2-home",
+      "name": "qiyuor2.me",
+      "group": "Sites",
+      "publicUrl": "https://qiyuor2.me",
+      "status": "operational",
+      "uptime30d": 100,
+      "latencyMs": 651,
+      "checkedAt": "2026-11-27T12:07:19.632Z",
+      "endpoints": [
+        {
+          "id": "https",
+          "label": "HTTPS",
+          "status": "operational",
+          "httpStatus": 200,
+          "latencyMs": 651,
+          "checkedAt": "2026-11-27T12:07:19.632Z"
+        }
+      ],
+      "days": [
+        {
+          "date": "2026-10-29",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-10-30",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-10-31",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-01",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-02",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-03",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-04",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-05",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-06",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-07",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-08",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-09",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-10",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-11",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-12",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-13",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-14",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-15",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-16",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-17",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-18",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-19",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-20",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-21",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-22",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-23",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-24",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-25",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-26",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-27",
+          "status": "operational",
+          "checks": 1,
+          "okChecks": 1,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": 651,
+          "uptimePercent": 100
+        }
+      ]
+    },
+    {
+      "id": "qiyuor2-blog",
+      "name": "blog.qiyuor2.me",
+      "group": "Sites",
+      "publicUrl": "https://blog.qiyuor2.me",
+      "status": "operational",
+      "uptime30d": 100,
+      "latencyMs": 752,
+      "checkedAt": "2026-11-27T12:07:19.728Z",
+      "endpoints": [
+        {
+          "id": "https",
+          "label": "HTTPS",
+          "status": "operational",
+          "httpStatus": 200,
+          "latencyMs": 752,
+          "checkedAt": "2026-11-27T12:07:19.728Z"
+        }
+      ],
+      "days": [
+        {
+          "date": "2026-10-29",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-10-30",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-10-31",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-01",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-02",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-03",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-04",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-05",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-06",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-07",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-08",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-09",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-10",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-11",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-12",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-13",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-14",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-15",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-16",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-17",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-18",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-19",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-20",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-21",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-22",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-23",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-24",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-25",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-26",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-27",
+          "status": "operational",
+          "checks": 1,
+          "okChecks": 1,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": 752,
+          "uptimePercent": 100
+        }
+      ]
+    },
+    {
+      "id": "qiyuor2-tabi",
+      "name": "tabi.qiyuor2.me",
+      "group": "Sites",
+      "publicUrl": "https://tabi.qiyuor2.me",
+      "status": "operational",
+      "uptime30d": 100,
+      "latencyMs": 858,
+      "checkedAt": "2026-11-27T12:07:19.729Z",
+      "endpoints": [
+        {
+          "id": "https",
+          "label": "HTTPS",
+          "status": "operational",
+          "httpStatus": 200,
+          "latencyMs": 858,
+          "checkedAt": "2026-11-27T12:07:19.729Z"
+        }
+      ],
+      "days": [
+        {
+          "date": "2026-10-29",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-10-30",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-10-31",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-01",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-02",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-03",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-04",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-05",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-06",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-07",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-08",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-09",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-10",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-11",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-12",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-13",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-14",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-15",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-16",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-17",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-18",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-19",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-20",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-21",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-22",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-23",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-24",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-25",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-26",
+          "status": "nodata",
+          "checks": 0,
+          "okChecks": 0,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": null,
+          "uptimePercent": null
+        },
+        {
+          "date": "2026-11-27",
+          "status": "operational",
+          "checks": 1,
+          "okChecks": 1,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": 858,
+          "uptimePercent": 100
+        }
+      ]
+    }
+  ],
+  "incidents": []
+}
