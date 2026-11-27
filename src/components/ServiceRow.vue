@@ -148,7 +148,14 @@ function labelTextClass(status: ServiceStatus): string {
             <span
               v-for="(val, key) in endpoint.details"
               :key="key"
-              class="rounded-[4px] bg-surface px-1.5 py-0.5 font-mono text-[12px] text-muted-foreground"
+              class="rounded-[4px] px-1.5 py-0.5 font-mono text-[12px]"
+              :class="
+                val.toLowerCase() === 'ok'
+                  ? 'bg-surface text-muted-foreground'
+                  : val.toLowerCase() === 'degraded'
+                    ? badgeClass('degraded')
+                    : badgeClass('down')
+              "
             >
               {{ key }}:{{ val }}
             </span>

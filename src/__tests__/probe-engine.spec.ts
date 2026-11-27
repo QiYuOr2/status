@@ -14,7 +14,7 @@ describe("probe engine", () => {
       label: "/status",
       urlEnv: "BOKU_SYNC_URL",
       path: "/status",
-      checkType: "boku-sync-status",
+      checkType: "service-status",
     };
 
     expect(resolveEndpointUrl(endpoint, { BOKU_SYNC_URL: "https://sync.example.com/" })).toBe(
@@ -26,13 +26,13 @@ describe("probe engine", () => {
     expect(resolveEndpointUrl(endpoint, {})).toBeNull();
   });
 
-  it("evaluates boku-sync /status ok and degraded responses with dependency details", () => {
+  it("evaluates unified service-status responses across NanaBot, Boku Sync, and Rei Bridge", () => {
     const endpoint: EndpointConfig = {
       id: "status",
       label: "/status",
       urlEnv: "BOKU_SYNC_URL",
       path: "/status",
-      checkType: "boku-sync-status",
+      checkType: "service-status",
     };
 
     const okSample = evaluateEndpointResponse(
@@ -44,13 +44,13 @@ describe("probe engine", () => {
         bodyText: JSON.stringify({
           status: "ok",
           uptimeSeconds: 3600,
-          checks: { database: "ok", schemaVersion: 3, schemaLatest: 3, storage: "ok" },
+          checks: { database: "ok", schemaVersion: 3, schemaLatest: 3, storage: "ok", auth: "ok" },
         }),
       },
       "2026-11-27T10:00:00.000Z",
     );
     expect(okSample.status).toBe("operational");
-    expect(okSample.details).toEqual({ database: "ok", storage: "ok" });
+    expect(okSample.details).toEqual({ database: "ok", storage: "ok", auth: "ok" });
 
     const degradedSample = evaluateEndpointResponse(
       endpoint,
@@ -61,13 +61,14 @@ describe("probe engine", () => {
         bodyText: JSON.stringify({
           status: "degraded",
           uptimeSeconds: 3600,
-          checks: { database: "ok", storage: "error" },
+          checks: { bot: "ok", channels: "degraded", storage: "ok" },
         }),
       },
       "2026-11-27T10:05:00.000Z",
     );
     expect(degradedSample.status).toBe("degraded");
-    expect(degradedSample.error).toContain("storage: error");
+    expect(degradedSample.details).toEqual({ bot: "ok", channels: "degraded", storage: "ok" });
+    expect(degradedSample.error).toContain("channels: degraded");
   });
 
   it("evaluates json-ok endpoints such as NanaBot /api/health", () => {

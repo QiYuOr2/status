@@ -1,6 +1,6 @@
 export type ServiceStatus = "operational" | "degraded" | "down" | "nodata";
 
-export type MonitorCheckType = "http" | "json-ok" | "boku-sync-status";
+export type MonitorCheckType = "http" | "json-ok" | "service-status";
 
 export interface EndpointConfig {
   id: string;

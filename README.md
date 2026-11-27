@@ -20,11 +20,11 @@
 
 在 GitHub 仓库的 **Settings → Secrets and variables → Actions** 中添加以下 Secrets 即可启用对应探测：
 
-| Secret 名称           | 说明                                           | 探测端点                                                        |
-| --------------------- | ---------------------------------------------- | --------------------------------------------------------------- |
-| `NANABOT_SITE_URL`    | NanaBot Web 控制台基础地址（如 `https://...`） | `GET /api/health`（校验 `{"ok": true}`）                        |
-| `BOKU_SYNC_URL`       | Boku Sync Server 基础地址                      | `GET /status`（含 `database` / `storage` 状态）、`GET /healthz` |
-| `BOKU_REI_BRIDGE_URL` | Boku Rei Bridge 基础地址                       | `GET /health`、`GET /diary/status`                              |
+| Secret 名称           | 说明                                           | 探测端点                                                                  |
+| --------------------- | ---------------------------------------------- | ------------------------------------------------------------------------- |
+| `NANABOT_SITE_URL`    | NanaBot Web 控制台基础地址（如 `https://...`） | `GET /api/status`（含 `bot` / `channels` / `storage`）、`GET /api/health` |
+| `BOKU_SYNC_URL`       | Boku Sync Server 基础地址                      | `GET /status`（含 `database` / `storage` / `auth`）、`GET /healthz`       |
+| `BOKU_REI_BRIDGE_URL` | Boku Rei Bridge 基础地址                       | `GET /status`（含 `config` / `storage`）、`GET /health`                   |
 
 未配置的 Secret 对应服务会自动显示为 `无数据`（待配置），不会产生误报。配置完成后可在 GitHub Actions 手动运行一次 **Probe Services** 立即生成快照。
 

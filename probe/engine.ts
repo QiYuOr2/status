@@ -101,7 +101,7 @@ export function evaluateEndpointResponse(
     };
   }
 
-  if (endpoint.checkType === "boku-sync-status") {
+  if (endpoint.checkType === "service-status") {
     let parsed: Record<string, unknown> | null = null;
     try {
       parsed = JSON.parse(result.bodyText) as Record<string, unknown>;
