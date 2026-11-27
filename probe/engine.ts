@@ -110,16 +110,20 @@ export function evaluateEndpointResponse(
     }
 
     const details: Record<string, string> = {};
-    if (parsed) {
-      if (typeof parsed.database === "string") details.database = parsed.database;
-      else if (parsed.database && typeof parsed.database === "object") {
-        const dbStatus = (parsed.database as Record<string, unknown>).status;
-        if (typeof dbStatus === "string") details.database = dbStatus;
-      }
-      if (typeof parsed.storage === "string") details.storage = parsed.storage;
-      else if (parsed.storage && typeof parsed.storage === "object") {
-        const stStatus = (parsed.storage as Record<string, unknown>).status;
-        if (typeof stStatus === "string") details.storage = stStatus;
+    const checksObj =
+      parsed?.checks && typeof parsed.checks === "object"
+        ? (parsed.checks as Record<string, unknown>)
+        : parsed;
+
+    if (checksObj) {
+      for (const key of ["database", "storage", "auth", "bot", "channels", "config"]) {
+        const val = checksObj[key];
+        if (typeof val === "string") {
+          details[key] = val;
+        } else if (val && typeof val === "object") {
+          const nestedStatus = (val as Record<string, unknown>).status;
+          if (typeof nestedStatus === "string") details[key] = nestedStatus;
+        }
       }
     }
 

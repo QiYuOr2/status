@@ -41,7 +41,11 @@ describe("probe engine", () => {
         ok: true,
         httpStatus: 200,
         latencyMs: 140,
-        bodyText: JSON.stringify({ status: "ok", database: "ok", storage: "ok" }),
+        bodyText: JSON.stringify({
+          status: "ok",
+          uptimeSeconds: 3600,
+          checks: { database: "ok", schemaVersion: 3, schemaLatest: 3, storage: "ok" },
+        }),
       },
       "2026-11-27T10:00:00.000Z",
     );
@@ -54,7 +58,11 @@ describe("probe engine", () => {
         ok: false,
         httpStatus: 503,
         latencyMs: 310,
-        bodyText: JSON.stringify({ status: "degraded", database: "ok", storage: "error" }),
+        bodyText: JSON.stringify({
+          status: "degraded",
+          uptimeSeconds: 3600,
+          checks: { database: "ok", storage: "error" },
+        }),
       },
       "2026-11-27T10:05:00.000Z",
     );
