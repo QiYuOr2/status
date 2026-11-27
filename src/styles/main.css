@@ -1,41 +1,53 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --surface: rgba(24, 24, 24, 0.025);
-  --surface-hover: rgba(24, 24, 24, 0.045);
+  --background: #fafafa;
+  --card: #ffffff;
+  --surface: rgba(24, 24, 24, 0.035);
+  --surface-hover: rgba(24, 24, 24, 0.055);
   --popover: #ffffff;
   --foreground: #181818;
   --muted-foreground: #6a6a6a;
-  --border: rgba(24, 24, 24, 0.08);
-  --border-strong: rgba(24, 24, 24, 0.14);
+  --border: rgba(24, 24, 24, 0.09);
+  --border-strong: rgba(24, 24, 24, 0.16);
+  --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
 
   --status-ok: #10b981;
   --status-ok-text: #047857;
+  --status-ok-bg: rgba(16, 185, 129, 0.1);
   --status-degraded: #f59e0b;
   --status-degraded-text: #b45309;
+  --status-degraded-bg: rgba(245, 158, 11, 0.12);
   --status-down: #ef4444;
   --status-down-text: #b91c1c;
-  --status-nodata: rgba(24, 24, 24, 0.1);
+  --status-down-bg: rgba(239, 68, 68, 0.1);
+  --status-nodata: rgba(24, 24, 24, 0.12);
+  --status-nodata-bg: rgba(24, 24, 24, 0.055);
 }
 
 .dark {
-  --background: #0d0d0e;
-  --surface: rgba(255, 255, 255, 0.035);
-  --surface-hover: rgba(255, 255, 255, 0.065);
-  --popover: #141416;
+  --background: #09090b;
+  --card: #121215;
+  --surface: rgba(255, 255, 255, 0.045);
+  --surface-hover: rgba(255, 255, 255, 0.08);
+  --popover: #18181c;
   --foreground: #f2f2f2;
   --muted-foreground: #96969b;
-  --border: rgba(255, 255, 255, 0.08);
-  --border-strong: rgba(255, 255, 255, 0.15);
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.17);
+  --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.035);
 
   --status-ok: #10b981;
   --status-ok-text: #34d399;
+  --status-ok-bg: rgba(16, 185, 129, 0.13);
   --status-degraded: #f59e0b;
   --status-degraded-text: #fbbf24;
+  --status-degraded-bg: rgba(245, 158, 11, 0.15);
   --status-down: #ef4444;
   --status-down-text: #f87171;
-  --status-nodata: rgba(255, 255, 255, 0.1);
+  --status-down-bg: rgba(239, 68, 68, 0.15);
+  --status-nodata: rgba(255, 255, 255, 0.12);
+  --status-nodata-bg: rgba(255, 255, 255, 0.06);
 }
 
 @theme inline {
@@ -46,6 +58,7 @@
     "Geist Mono Variable", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
   --color-background: var(--background);
+  --color-card: var(--card);
   --color-surface: var(--surface);
   --color-surface-hover: var(--surface-hover);
   --color-popover: var(--popover);
@@ -56,11 +69,15 @@
 
   --color-status-ok: var(--status-ok);
   --color-status-ok-text: var(--status-ok-text);
+  --color-status-ok-bg: var(--status-ok-bg);
   --color-status-degraded: var(--status-degraded);
   --color-status-degraded-text: var(--status-degraded-text);
+  --color-status-degraded-bg: var(--status-degraded-bg);
   --color-status-down: var(--status-down);
   --color-status-down-text: var(--status-down-text);
+  --color-status-down-bg: var(--status-down-bg);
   --color-status-nodata: var(--status-nodata);
+  --color-status-nodata-bg: var(--status-nodata-bg);
 }
 
 @layer base {

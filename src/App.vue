@@ -44,7 +44,7 @@ const todayStr = computed(() => {
 </script>
 
 <template>
-  <div class="mx-auto min-h-screen max-w-[800px] px-6 py-12 sm:py-16">
+  <div class="mx-auto min-h-screen max-w-[820px] px-5 py-10 sm:px-6 sm:py-14">
     <SiteHeader
       :generated-at="snapshot?.generatedAt ?? null"
       :now-ms="nowMs"
@@ -54,21 +54,21 @@ const todayStr = computed(() => {
       @toggle-theme="toggleTheme"
     />
 
-    <main class="mt-12 space-y-12">
-      <div v-if="loading" class="space-y-8" aria-busy="true" aria-label="加载中">
-        <div class="h-20 rounded-[16px] bg-surface" />
-        <div class="h-32 rounded-[12px] bg-surface" />
-        <div class="h-32 rounded-[12px] bg-surface" />
+    <main class="mt-10 space-y-10">
+      <div v-if="loading" class="space-y-4" aria-busy="true" aria-label="加载中">
+        <div class="h-18 animate-pulse rounded-[8px] border border-border bg-card" />
+        <div class="h-28 animate-pulse rounded-[8px] border border-border bg-card" />
+        <div class="h-28 animate-pulse rounded-[8px] border border-border bg-card" />
       </div>
 
       <section
         v-else-if="error || !snapshot"
-        class="flex items-center justify-between gap-4 rounded-[16px] border border-border bg-surface px-8 py-6"
+        class="flex items-center justify-between gap-4 rounded-[8px] border border-border bg-card px-5 py-5 shadow-[var(--card-shadow)] sm:px-6"
       >
-        <span class="text-[16px] text-foreground">{{ error ?? "状态数据暂不可用" }}</span>
+        <span class="text-[15px] text-foreground">{{ error ?? "状态数据暂不可用" }}</span>
         <button
           type="button"
-          class="h-8 cursor-pointer rounded-[8px] border border-border px-4 text-[14px] font-medium text-foreground transition-colors hover:bg-surface-hover"
+          class="h-8 cursor-pointer rounded-[6px] border border-border bg-background px-3.5 text-[14px] font-medium text-foreground transition-colors hover:border-border-strong hover:bg-surface-hover"
           @click="refresh"
         >
           重试
@@ -94,6 +94,6 @@ const todayStr = computed(() => {
       </template>
     </main>
 
-    <SiteFooter class="mt-16" :interval-minutes="snapshot?.intervalMinutes ?? 5" />
+    <SiteFooter class="mt-14" :interval-minutes="snapshot?.intervalMinutes ?? 5" />
   </div>
 </template>

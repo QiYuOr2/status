@@ -25,13 +25,13 @@ const aggregateUptime = computed(() => {
 const dotClass = computed(() => {
   switch (props.overallStatus) {
     case "operational":
-      return "bg-status-ok";
+      return "bg-status-ok ring-status-ok-bg";
     case "degraded":
-      return "bg-status-degraded";
+      return "bg-status-degraded ring-status-degraded-bg";
     case "down":
-      return "bg-status-down";
+      return "bg-status-down ring-status-down-bg";
     case "nodata":
-      return "bg-status-nodata";
+      return "bg-status-nodata ring-status-nodata-bg";
   }
 });
 </script>
@@ -39,21 +39,33 @@ const dotClass = computed(() => {
 <template>
   <section
     aria-label="全局服务状态"
-    class="flex flex-wrap items-center justify-between gap-4 rounded-[16px] border border-border bg-surface px-8 py-6"
+    class="flex flex-wrap items-center justify-between gap-4 rounded-[8px] border border-border bg-card px-5 py-5 shadow-[var(--card-shadow)] sm:px-6"
   >
-    <div class="flex items-center gap-4">
-      <span class="h-3 w-3 shrink-0 rounded-full" :class="dotClass" aria-hidden="true" />
+    <div class="flex items-center gap-3.5">
+      <span class="h-2.5 w-2.5 shrink-0 rounded-full ring-4" :class="dotClass" aria-hidden="true" />
       <h1 class="text-[18px] font-semibold tracking-[-0.015em] text-foreground">
         {{ overallStatusTitle(overallStatus) }}
       </h1>
     </div>
 
-    <div class="flex items-center gap-6 font-mono text-[14px] text-muted-foreground tabular-nums">
+    <div
+      class="flex flex-wrap items-center gap-3 font-mono text-[13px] text-muted-foreground tabular-nums sm:gap-4 sm:text-[14px]"
+    >
       <span v-if="activeServices.length > 0">
         {{ operationalCount }}/{{ activeServices.length }} 正常
       </span>
+      <span
+        v-if="activeServices.length > 0 && unconfiguredCount > 0"
+        class="text-border-strong select-none"
+        aria-hidden="true"
+      >
+        ·
+      </span>
       <span v-if="unconfiguredCount > 0">{{ unconfiguredCount }} 待配置</span>
-      <span v-if="aggregateUptime !== null" class="font-medium text-foreground">
+      <span
+        v-if="aggregateUptime !== null"
+        class="rounded-[5px] bg-surface px-2 py-0.5 font-medium text-foreground"
+      >
         {{ formatUptime(aggregateUptime) }}
       </span>
     </div>

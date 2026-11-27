@@ -35,30 +35,30 @@ const groupedByDay = computed(() => {
 
 <template>
   <section aria-label="历史事故">
-    <div class="mb-4 flex items-center justify-between gap-4">
-      <h2 class="text-[18px] font-semibold tracking-[-0.015em] text-foreground">历史事故</h2>
-      <span class="text-[14px] text-muted-foreground">最近 30 天</span>
+    <div class="mb-3 flex items-center justify-between gap-4 px-0.5">
+      <h2 class="text-[16px] font-semibold tracking-[-0.015em] text-foreground">历史事故</h2>
+      <span class="text-[13px] text-muted-foreground">最近 30 天</span>
     </div>
 
     <div
       v-if="groupedByDay.length === 0"
-      class="border-t border-border py-8 text-[14px] text-muted-foreground"
+      class="rounded-[8px] border border-border bg-card px-5 py-5 text-[14px] text-muted-foreground shadow-[var(--card-shadow)] sm:px-6"
     >
       最近 30 天无事故记录
     </div>
 
-    <div v-else class="space-y-8 border-t border-border pt-6">
-      <div v-for="group in groupedByDay" :key="group.label" class="space-y-4">
-        <h3 class="text-[14px] font-medium text-muted-foreground">{{ group.label }}</h3>
+    <div v-else class="space-y-6">
+      <div v-for="group in groupedByDay" :key="group.label" class="space-y-2.5">
+        <h3 class="px-0.5 text-[13px] font-medium text-muted-foreground">{{ group.label }}</h3>
 
-        <div class="divide-y divide-border">
+        <div class="space-y-2.5">
           <article
             v-for="incident in group.items"
             :key="incident.id"
             :id="`incident-${incident.id}`"
-            class="flex flex-wrap items-center justify-between gap-4 py-4"
+            class="flex flex-wrap items-center justify-between gap-4 rounded-[8px] border border-border bg-card px-5 py-4 shadow-[var(--card-shadow)] transition-colors duration-150 hover:border-border-strong sm:px-6"
           >
-            <div class="flex min-w-0 items-center gap-4">
+            <div class="flex min-w-0 items-center gap-3">
               <span
                 class="h-2 w-2 shrink-0 rounded-full"
                 :class="incident.severity === 'down' ? 'bg-status-down' : 'bg-status-degraded'"
@@ -73,7 +73,7 @@ const groupedByDay = computed(() => {
             </div>
 
             <div
-              class="flex items-center gap-4 font-mono text-[14px] text-muted-foreground tabular-nums"
+              class="flex items-center gap-4 font-mono text-[13px] text-muted-foreground tabular-nums"
             >
               <span>
                 {{ formatShanghaiClock(incident.startedAt) }}–{{
