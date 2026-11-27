@@ -1,0 +1,63 @@
+name: Probe Services
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: status-probe
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Checkout data branch
+        run: |
+          git fetch origin data:data || true
+          if git show-ref --verify --quiet refs/heads/data; then
+            git worktree add .status-data data
+          else
+            git worktree add --orphan -b data .status-data
+          fi
+
+      - name: Run service probes
+        env:
+          NANABOT_SITE_URL: ${{ secrets.NANABOT_SITE_URL }}
+          BOKU_SYNC_URL: ${{ secrets.BOKU_SYNC_URL }}
+          BOKU_REI_BRIDGE_URL: ${{ secrets.BOKU_REI_BRIDGE_URL }}
+        run: pnpm probe --out .status-data/status.json
+
+      - name: Publish snapshot to data branch
+        run: |
+          cd .status-data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add status.json
+          if git diff --cached --quiet; then
+            echo "No status changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(data): update status snapshot"
+          git push origin data
