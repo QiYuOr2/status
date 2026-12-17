@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T13:44:07.516Z",
+  "generatedAt": "2026-12-17T18:41:30.155Z",
   "intervalMinutes": 5,
   "overallStatus": "operational",
   "services": [
@@ -10,16 +10,16 @@
       "group": "NanaBot",
       "status": "operational",
       "uptime30d": 100,
-      "latencyMs": 499,
-      "checkedAt": "2026-12-17T13:44:07.516Z",
+      "latencyMs": 611,
+      "checkedAt": "2026-12-17T18:41:30.155Z",
       "endpoints": [
         {
           "id": "status",
           "label": "/api/status",
           "status": "operational",
           "httpStatus": 200,
-          "latencyMs": 499,
-          "checkedAt": "2026-12-17T13:44:07.516Z",
+          "latencyMs": 611,
+          "checkedAt": "2026-12-17T18:41:30.155Z",
           "details": {
             "storage": "ok",
             "bot": "ok",
@@ -31,21 +31,11 @@
           "label": "/api/health",
           "status": "operational",
           "httpStatus": 200,
-          "latencyMs": 465,
-          "checkedAt": "2026-12-17T13:44:07.547Z"
+          "latencyMs": 584,
+          "checkedAt": "2026-12-17T18:41:30.200Z"
         }
       ],
       "days": [
-        {
-          "date": "2026-11-18",
-          "status": "nodata",
-          "checks": 0,
-          "okChecks": 0,
-          "degradedChecks": 0,
-          "downChecks": 0,
-          "avgLatencyMs": null,
-          "uptimePercent": null
-        },
         {
           "date": "2026-11-19",
           "status": "nodata",
@@ -335,6 +325,16 @@
           "downChecks": 0,
           "avgLatencyMs": 489,
           "uptimePercent": 100
+        },
+        {
+          "date": "2026-12-18",
+          "status": "operational",
+          "checks": 1,
+          "okChecks": 1,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": 611,
+          "uptimePercent": 100
         }
       ]
     },
@@ -344,16 +344,16 @@
       "group": "Boku",
       "status": "operational",
       "uptime30d": 100,
-      "latencyMs": 2275,
-      "checkedAt": "2026-12-17T13:44:07.548Z",
+      "latencyMs": 2330,
+      "checkedAt": "2026-12-17T18:41:30.201Z",
       "endpoints": [
         {
           "id": "status",
           "label": "/status",
           "status": "operational",
           "httpStatus": 200,
-          "latencyMs": 2275,
-          "checkedAt": "2026-12-17T13:44:07.548Z",
+          "latencyMs": 2330,
+          "checkedAt": "2026-12-17T18:41:30.201Z",
           "details": {
             "database": "ok",
             "storage": "ok",
@@ -365,21 +365,11 @@
           "label": "/healthz",
           "status": "operational",
           "httpStatus": 200,
-          "latencyMs": 466,
-          "checkedAt": "2026-12-17T13:44:07.549Z"
+          "latencyMs": 563,
+          "checkedAt": "2026-12-17T18:41:30.202Z"
         }
       ],
       "days": [
-        {
-          "date": "2026-11-18",
-          "status": "nodata",
-          "checks": 0,
-          "okChecks": 0,
-          "degradedChecks": 0,
-          "downChecks": 0,
-          "avgLatencyMs": null,
-          "uptimePercent": null
-        },
         {
           "date": "2026-11-19",
           "status": "nodata",
@@ -669,6 +659,16 @@
           "downChecks": 0,
           "avgLatencyMs": 2378,
           "uptimePercent": 100
+        },
+        {
+          "date": "2026-12-18",
+          "status": "operational",
+          "checks": 1,
+          "okChecks": 1,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": 2330,
+          "uptimePercent": 100
         }
       ]
     },
@@ -678,16 +678,16 @@
       "group": "Boku",
       "status": "operational",
       "uptime30d": 100,
-      "latencyMs": 467,
-      "checkedAt": "2026-12-17T13:44:07.549Z",
+      "latencyMs": 559,
+      "checkedAt": "2026-12-17T18:41:30.202Z",
       "endpoints": [
         {
           "id": "status",
           "label": "/status",
           "status": "operational",
           "httpStatus": 200,
-          "latencyMs": 467,
-          "checkedAt": "2026-12-17T13:44:07.549Z",
+          "latencyMs": 559,
+          "checkedAt": "2026-12-17T18:41:30.202Z",
           "details": {
             "storage": "ok",
             "config": "ok"
@@ -698,21 +698,11 @@
           "label": "/health",
           "status": "operational",
           "httpStatus": 200,
-          "latencyMs": 464,
-          "checkedAt": "2026-12-17T13:44:07.550Z"
+          "latencyMs": 564,
+          "checkedAt": "2026-12-17T18:41:30.203Z"
         }
       ],
       "days": [
-        {
-          "date": "2026-11-18",
-          "status": "nodata",
-          "checks": 0,
-          "okChecks": 0,
-          "degradedChecks": 0,
-          "downChecks": 0,
-          "avgLatencyMs": null,
-          "uptimePercent": null
-        },
         {
           "date": "2026-11-19",
           "status": "nodata",
@@ -1002,6 +992,16 @@
           "downChecks": 0,
           "avgLatencyMs": 464,
           "uptimePercent": 100
+        },
+        {
+          "date": "2026-12-18",
+          "status": "operational",
+          "checks": 1,
+          "okChecks": 1,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": 559,
+          "uptimePercent": 100
         }
       ]
     },
@@ -1012,29 +1012,19 @@
       "publicUrl": "https://qiyuor2.me",
       "status": "operational",
       "uptime30d": 100,
-      "latencyMs": 553,
-      "checkedAt": "2026-12-17T13:44:07.550Z",
+      "latencyMs": 648,
+      "checkedAt": "2026-12-17T18:41:30.204Z",
       "endpoints": [
         {
           "id": "https",
           "label": "HTTPS",
           "status": "operational",
           "httpStatus": 200,
-          "latencyMs": 553,
-          "checkedAt": "2026-12-17T13:44:07.550Z"
+          "latencyMs": 648,
+          "checkedAt": "2026-12-17T18:41:30.204Z"
         }
       ],
       "days": [
-        {
-          "date": "2026-11-18",
-          "status": "nodata",
-          "checks": 0,
-          "okChecks": 0,
-          "degradedChecks": 0,
-          "downChecks": 0,
-          "avgLatencyMs": null,
-          "uptimePercent": null
-        },
         {
           "date": "2026-11-19",
           "status": "nodata",
@@ -1324,6 +1314,16 @@
           "downChecks": 0,
           "avgLatencyMs": 555,
           "uptimePercent": 100
+        },
+        {
+          "date": "2026-12-18",
+          "status": "operational",
+          "checks": 1,
+          "okChecks": 1,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": 648,
+          "uptimePercent": 100
         }
       ]
     },
@@ -1334,29 +1334,19 @@
       "publicUrl": "https://blog.qiyuor2.me",
       "status": "operational",
       "uptime30d": 100,
-      "latencyMs": 610,
-      "checkedAt": "2026-12-17T13:44:07.563Z",
+      "latencyMs": 500,
+      "checkedAt": "2026-12-17T18:41:30.231Z",
       "endpoints": [
         {
           "id": "https",
           "label": "HTTPS",
           "status": "operational",
           "httpStatus": 200,
-          "latencyMs": 610,
-          "checkedAt": "2026-12-17T13:44:07.563Z"
+          "latencyMs": 500,
+          "checkedAt": "2026-12-17T18:41:30.231Z"
         }
       ],
       "days": [
-        {
-          "date": "2026-11-18",
-          "status": "nodata",
-          "checks": 0,
-          "okChecks": 0,
-          "degradedChecks": 0,
-          "downChecks": 0,
-          "avgLatencyMs": null,
-          "uptimePercent": null
-        },
         {
           "date": "2026-11-19",
           "status": "nodata",
@@ -1646,6 +1636,16 @@
           "downChecks": 0,
           "avgLatencyMs": 463,
           "uptimePercent": 100
+        },
+        {
+          "date": "2026-12-18",
+          "status": "operational",
+          "checks": 1,
+          "okChecks": 1,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": 500,
+          "uptimePercent": 100
         }
       ]
     },
@@ -1656,29 +1656,19 @@
       "publicUrl": "https://tabi.qiyuor2.me",
       "status": "operational",
       "uptime30d": 100,
-      "latencyMs": 739,
-      "checkedAt": "2026-12-17T13:44:07.564Z",
+      "latencyMs": 957,
+      "checkedAt": "2026-12-17T18:41:30.232Z",
       "endpoints": [
         {
           "id": "https",
           "label": "HTTPS",
           "status": "operational",
           "httpStatus": 200,
-          "latencyMs": 739,
-          "checkedAt": "2026-12-17T13:44:07.564Z"
+          "latencyMs": 957,
+          "checkedAt": "2026-12-17T18:41:30.232Z"
         }
       ],
       "days": [
-        {
-          "date": "2026-11-18",
-          "status": "nodata",
-          "checks": 0,
-          "okChecks": 0,
-          "degradedChecks": 0,
-          "downChecks": 0,
-          "avgLatencyMs": null,
-          "uptimePercent": null
-        },
         {
           "date": "2026-11-19",
           "status": "nodata",
@@ -1967,6 +1957,16 @@
           "degradedChecks": 0,
           "downChecks": 0,
           "avgLatencyMs": 774,
+          "uptimePercent": 100
+        },
+        {
+          "date": "2026-12-18",
+          "status": "operational",
+          "checks": 1,
+          "okChecks": 1,
+          "degradedChecks": 0,
+          "downChecks": 0,
+          "avgLatencyMs": 957,
           "uptimePercent": 100
         }
       ]
